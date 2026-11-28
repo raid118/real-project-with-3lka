@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&display=swap');
+p {
+  font-family: 'Newsreader', serif;
+}
+.navbar a{
+    color: aliceblue;
+    font-size: 18px;
+    text-decoration: none;
+    margin-left:35px ;
+    border-bottom: 2px solid transparent;
+    transition: 0.3s;
+}
+.navbar a:hover{
+   color: #bdc2c0;
+   cursor: pointer;
+}
+* {
+  color: rgb(111, 255, 205);
+}
+
+body {
+  background-color: black;
+}
+
+p {
+  margin-bottom: 40px;
+  font-size: 10px;
+}
+
+.row {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 40px;
+  align-items: flex-start;
+}
+
+.main {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  width: 750px;
+  flex-shrink: 0;
+}
+.others {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+body {
+  display: block;
+  min-height: auto;
+  padding: 200px 8px 0;   
+}
+h1{
+  margin-bottom: 10px;
+}
